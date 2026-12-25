@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Sat.Api\\Sat.Api.csproj",
+        "Action": "Start",
+        "LaunchProfile": "https"
+      },
+      {
+        "Path": "Sat.Client\\Sat.Client.csproj",
+        "Action": "Start",
+        "LaunchProfile": "https"
+      }
+    ]
+  }
+]

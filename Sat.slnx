@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Sat.Api.Tests/Sat.Api.Tests.csproj" />
+  <Project Path="Sat.Api/Sat.Api.csproj" />
+  <Project Path="Sat.Application.Tests/Sat.Application.Tests.csproj" />
+  <Project Path="Sat.Application/Sat.Application.csproj" />
+  <Project Path="Sat.Client/Sat.Client.csproj" />
+  <Project Path="Sat.Domain.Tests/Sat.Domain.Tests.csproj" />
+  <Project Path="Sat.Domain/Sat.Domain.csproj" />
+  <Project Path="Sat.Infrastructure.Tests/Sat.Infrastructure.Tests.csproj" />
+  <Project Path="Sat.Infrastructure/Sat.Infrastructure.csproj" />
+  <Project Path="Sat.Shared/Sat.Shared.csproj" />
+</Solution>
